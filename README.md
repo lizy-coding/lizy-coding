@@ -70,36 +70,42 @@ IoT 开发不只是连接设备，也包括设备状态、权限、生命周期�
 
 **把 Flutter 的底层机制、工程架构与跨平台能力，变成可以运行、交互和观察的学习现场。**
 
-目前组织了 23 个学习模块，涵盖三棵树、事件循环、Stream、Isolate、状态管理、动效、3D，以及网络和平台能力。通过统一的模块目录与教学页面，将机制讲解和实际操作连接起来。
+23 个学习模块覆盖三棵树、事件循环、状态管理、动效与平台能力。v1.2.10 新增 **GenUI 模块**（AI 生成界面的渐进渲染管线）与**网络诊断模块**（桌面网络探测与结构化报告），并提供 macOS / Windows / Android / Web 四端安装包。
 
-近期持续完善学习内容、响应式导航与跨平台适配，并提供 Web 在线体验；桌面端结合多窗口探索不同学习场景，平台受限能力也会给出明确说明。
+[项目仓库](https://github.com/lizy-coding/flutter_forge) · [在线体验](https://lizy-coding.github.io/flutter_forge/) · [下载安装包](https://github.com/lizy-coding/flutter_forge/releases)
 
-[项目仓库](https://github.com/lizy-coding/flutter_forge) · [在线体验](https://lizy-coding.github.io/flutter_forge/)
-<img width="1312" height="922" alt="image" src="https://github.com/user-attachments/assets/41f00c31-b0ba-46b6-9359-2ff8d16b81aa" />
+![Flutter Forge：学习工作台与网络诊断模块](assets/forge_home_netdiag.png)
 
-<img width="1314" height="922" alt="image" src="https://github.com/user-attachments/assets/d8cade31-0200-420c-ba59-e7becdd018f1" />
+📐 BoundaryLens
+
+**让架构边界从口头约定，变成静态分析可以执行的规则。**
+
+规则契约约束模块依赖方向、保护模块公共入口，越界在 IDE 与 CI 中直接标红；提供 CLI 与 IntelliJ IDEA 双端集成。
+
+[项目仓库](https://github.com/lizy-coding/BoundaryLens) · [下载安装](https://github.com/lizy-coding/BoundaryLens/releases)
+
+<p align="center">
+  <img width="49%" alt="IDEA 中越界依赖标红" src="assets/boundarylens_boundary_error.png">
+  <img width="49%" alt="IDEA 中的规则提示" src="assets/boundarylens_timer_warning.png">
+</p>
 
 
 🎨 G-code Core
 
 **面向 Flutter 应用的 G-code 解析、轨迹构建、播放控制与图形可视化组件。**
 
-从读取加工指令，到生成运动轨迹，再到场景绘制与播放，将文本指令转化为可以观察的加工过程，也为探索解析、交互与图形渲染提供了具体场景。
-
-当前结合 Flutter GPU 实现可视化渲染，发布包支持 macOS 与 Android，持续打磨轨迹呈现和播放体验。
+从加工指令到运动轨迹再到场景绘制，将文本指令变成可以观察的加工过程；当前结合 Flutter GPU 实现渲染，发布包支持 macOS 与 Android。
 
 [项目仓库](https://github.com/lizy-coding/gcode_core)
 
-![G-code Core 演示](https://raw.githubusercontent.com/lizy-coding/gcode_core/master/gcode_print.gif)
+![G-code Core 绘制演示](assets/gcode_print.gif)
 
 
 🧠 Agent Hub
 
 **基于 LangGraph 的工作区管理与开发任务编排实践。**
 
-通过项目注册表组织工程上下文，将能力分析、任务拆解、Worker 执行、范围检查与结果验证连接起来。任务在受管 worktree 中执行，项目特有规则通过 Adapter 接入。
-
-Flutter Forge 是主要落地与验证工程。我在这个过程中探索如何让 Agent 在明确的上下文和修改边界内完成任务，并用代码、检查与运行结果验证交付。
+通过项目注册表组织工程上下文，将能力分析、任务拆解、Worker 执行、范围检查与结果验证连接起来；任务在受管 worktree 中执行，Flutter Forge 是主要落地工程。
 
 [项目仓库](https://github.com/lizy-coding/agent-hub)
 
@@ -113,36 +119,11 @@ Flutter Forge 是主要落地与验证工程。我在这个过程中探索如何
 Agent 可以显著提高实现速度，但平台插件涉及原生 API、生命周期、线程、权限和系统差异，不能只依赖代码生成结果。因此，我更关注如何让 Agent 在明确的工程约束中工作。
 
 
-# 🚀 Recent Focus
+# 🚀 近期进展
 
-
-- **学习与表达**：让 Flutter 的底层机制和工程经验更容易被观察、理解与复用。
-- **跨平台实践**：探索图形渲染、设备通信与原生能力在实际应用中的落地。
-- **Agent 工程**：将有效的开发经验沉淀为上下文约束、任务流程与验证工具。
-
-我关注清晰的工程边界、可验证的结果，以及工具在实际项目中的价值。
-
-### Agent 编排
-
-* 建立项目注册表和项目级 Adapter
-* 构建任务拆解、Worker 执行和集成流程
-* 固化仓库路径、修改范围与架构边界
-* 增加发布托管和安全执行通道
-* 同步 Agent 契约、项目事实和任务状态
-
-### Flutter 业务交付
-
-* 推进 Flutter Forge 的桌面端与 Android 适配
-* 建设模块脚手架和模块准入检查
-* 完善响应式导航和平台能力边界
-* 处理视频、USB、文件选择与多窗口能力
-* 建立 macOS、Windows 和 Android 验收流程
-
-### 图形业务能力
-
-* 推进 G-code 解析与场景建模
-* 将场景渲染统一到 Flutter GPU
-* 增加 macOS GPU 场景验证与验收证据
+- **FlutterForge v1.2.10**：GenUI 模块落地——A2UI 消息渐进渲染、动作分级本地过滤（零模型调用）；新增桌面网络诊断模块；macOS / Windows / Android / Web 四端 CI 出包。
+- **BoundaryLens 0.7.1**：首次分发——规则契约、模块公共入口保护，CLI 与 IDEA 双端集成。
+- **Agent Hub**：LangGraph 编排持续实战——worktree 隔离执行、范围检查与结果验证。
 
 > 从 IoT 与跨平台经验出发，  
 > 借助 Agent 建设工程能力，  
