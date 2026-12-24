@@ -2,180 +2,85 @@
 
 # 👋 Hi, I'm Lizy
 
-### 🧠 IoT · Flutter · AI Agent Engineering
+**IoT · Flutter · AI Agent Engineering**
 
-围绕 IoT 设备能力与跨平台业务场景，  
-使用 AI Agent 连接需求拆解、工程实现、质量验证与持续交付。
+`Dart`　`Kotlin`　`Python`　`C`
 
-Building IoT and Flutter applications through  
-AI-assisted engineering and agent-orchestrated workflows.
+[掘金](https://juejin.cn/user/2085122730895063/posts) · [技术笔记](https://github.com/lizy-coding/blog_documents) · [Email](mailto:zhenyu_li1998@163.com)
 
 </div>
 
----
+## 关于我
 
-# 🚀 关于我
+我从智能制造设备软件做起，后来转向跨平台应用开发。平时喜欢把联调中的问题做成实验，把重复的检查写成工具。
 
-我是一名长期从事 **IoT 与 Flutter 跨平台开发** 的工程师。
+- **设备开发**　用 C 做设备通信和数据采集，调试串口与 TCP/IP 连接，参与现场排障和性能优化。
+- **跨平台应用**　用 Kotlin 接入 Android 原生能力，用 Dart 和 Flutter 封装 BLE、USB 和设备事件订阅，参与移动端基础工程搭建。
+- **工业软件**　参与从零搭建 Windows 和 macOS 客户端，负责设备控制、算法接入和加工状态同步，也协调三人小组的需求梳理、迭代分工与回归测试。
+- **Agent 开发**　最初用 AI 辅助编码，后来开始用 Python 和 LangGraph 开发多仓库任务编排工具。
 
-过往工作主要围绕设备连接、系统能力接入、平台插件和复杂状态治理展开：
+## 🛠 主要项目
 
-**Flutter 与跨平台工程**
+### [Flutter Forge](https://github.com/lizy-coding/flutter_forge) · 交互式 Flutter 实验室
 
-- Android、macOS、Windows 平台能力接入与业务适配。
-- Flutter Plugin、MethodChannel / EventChannel 与原生接口封装。
-- 原生能力向 Dart API 的稳定映射，以及平台差异与降级策略。
-- 桌面窗口、文件选择、媒体播放与复杂界面交互。
-- 异步状态、订阅和应用生命周期管理。
+设备断线重连后，旧连接的最后一条消息有时会比新状态更晚到。我把这个场景做成了 Stream 实验，可以逐条回放，比较直接更新界面和先校验连接代次的区别。
 
-这些经历让我持续关注一个问题：
-
-> 如何把依赖设备、平台和异步状态的复杂需求，  
-> 转化为边界清晰、可以验证、能够持续交付的业务能力。
-
-如今 LLM 提供了很多有效的工作流
-
-**AI Agent 与工程实践**
-
-- 使用 Agent 辅助需求拆解、插件开发、功能实现与问题定位。
-- 用项目上下文、架构规则和任务契约约束代码修改。
-- 探索基于 LangGraph 的任务编排、隔离执行与评审集成。
-- 结合静态分析、自动化测试和真实平台运行验证开发结果。
-
----
-
-# 📡 IoT & Cross-platform Experience
-
-IoT 开发不只是连接设备，也包括设备状态、权限、生命周期、异常恢复和平台差异的系统治理。
-
-### 🔌 设备与系统能力
-
-* Bluetooth / BLE 设备发现与通信
-* USB 设备枚举、权限申请和热插拔监听
-* 电池状态、系统事件与后台任务
-* Android 与桌面系统能力封装
-* 设备事件流和 Flutter 状态同步
-
-### 🖥 跨平台业务适配
-
-* Android、macOS、Windows 差异治理
-* Flutter Plugin 与 MethodChannel 设计
-* 原生能力向 Dart API 的稳定映射
-* 桌面文件选择、窗口和媒体能力
-* 平台可用性、降级策略与异常边界
-
-### 📦 相关项目
-
-🛠 Flutter Forge
-
-**把 Flutter 的底层机制、工程架构与跨平台能力，变成可以运行、交互和观察的学习现场。**
-
-23 个学习模块覆盖三棵树、事件循环、状态管理、动效与平台能力。v1.2.10 新增 **GenUI 模块**（AI 生成界面的渐进渲染管线）与**网络诊断模块**（桌面网络探测与结构化报告），并提供 macOS / Windows / Android / Web 四端安装包。
-
-[项目仓库](https://github.com/lizy-coding/flutter_forge) · [在线体验](https://lizy-coding.github.io/flutter_forge/) · [下载安装包](https://github.com/lizy-coding/flutter_forge/releases)
-
-![Flutter Forge：学习工作台与网络诊断模块](assets/forge_home_netdiag.png)
-
-📐 BoundaryLens
-
-**让架构边界从口头约定，变成静态分析可以执行的规则。**
-
-规则契约约束模块依赖方向、保护模块公共入口，越界在 IDE 与 CI 中直接标红；提供 CLI 与 IntelliJ IDEA 双端集成。
-
-[项目仓库](https://github.com/lizy-coding/BoundaryLens) · [下载安装](https://github.com/lizy-coding/BoundaryLens/releases)
+[Flutter Forge v1.2.18](https://github.com/lizy-coding/flutter_forge/releases/tag/v1.2.18) 收录 36 个模块，其中 25 个支持 Web。左图是搜索请求乱序，右图是用 GenUI 固定消息回放的布局约束实验。
 
 <p align="center">
-  <img width="49%" alt="IDEA 中越界依赖标红" src="assets/boundarylens_boundary_error.png">
-  <img width="49%" alt="IDEA 中的规则提示" src="assets/boundarylens_timer_warning.png">
+  <a href="https://lizy-coding.github.io/flutter_forge/#/stream-event-replay"><img width="49%" src="assets/forge-stream.png" alt="Stream 回放，比较按到达顺序更新与按请求修订号更新的结果"></a>
+  <a href="https://lizy-coding.github.io/flutter_forge/#/genui-workbench"><img width="49%" src="assets/forge-genui.png" alt="GenUI 布局实验，紧约束下子组件期望宽度 120 dp，实际宽度 240 dp"></a>
 </p>
 
+<p align="center">
+  <a href="https://lizy-coding.github.io/flutter_forge/#/stream-event-replay">Stream 事件回放</a> · <a href="https://lizy-coding.github.io/flutter_forge/#/genui-workbench">GenUI 约束实验</a> · <a href="https://lizy-coding.github.io/flutter_forge/">在线体验</a>
+</p>
 
-🎨 G-code Core
+### [Agent Hub](https://github.com/lizy-coding/agent-hub) · 多仓库任务编排
 
-**面向 Flutter 应用的 G-code 解析、轨迹构建、播放控制与图形可视化组件。**
+我给每个仓库登记模块边界和验证命令。Agent Hub 根据任务依赖安排执行顺序，让 Worker 在独立的 Git worktree 里修改代码，再检查改动范围和测试结果。
 
-从加工指令到运动轨迹再到场景绘制，将文本指令变成可以观察的加工过程；当前结合 Flutter GPU 实现渲染，发布包支持 macOS 与 Android。
+发布 [Flutter Forge v1.2.18](https://github.com/lizy-coding/flutter_forge/releases/tag/v1.2.18) 时，Android 包首次上传超时。我用 Agent Hub 从原有清单恢复发布，随后重新下载四个附件，逐一核对 SHA-256。
 
-[项目仓库](https://github.com/lizy-coding/gcode_core)
+```text
+v1.2.18   SHA-256 (prefix)
+Android   42799a230979  OK
+macOS     19f3dd83388a  OK
+Web       edd46f6ace2c  OK
+Windows   e462b0c0e5e3  OK
+```
 
-![G-code Core 绘制演示](assets/gcode_print.gif)
+[任务拆分源码](https://github.com/lizy-coding/agent-hub/blob/main/src/agent_hub/graphs/decomposition.py) · [发布流程源码](https://github.com/lizy-coding/agent-hub/blob/main/src/agent_hub/graphs/release_hosting.py) · [四端构建记录](https://github.com/lizy-coding/flutter_forge/actions/runs/50505909057)
 
+## 其他项目
 
-🧠 Agent Hub
+**[gcode_core](https://github.com/lizy-coding/gcode_core)**　做工业软件时，我经常需要把屏幕上的一段刀路追溯到源文件中的某一行。这个库把 G-code 逐行解析、播放进度和 Flutter GPU 绘制串在一起。[在线试解析](https://lizy-coding.github.io/flutter_forge/#/gcode-visualizer)
 
-**基于 LangGraph 的工作区管理与开发任务编排实践。**
+<p align="center">
+  <img width="78%" src="assets/forge-spatial.gif" alt="Flutter Forge 的 G-code 空间实验，在立体、俯视、正视和侧视之间切换">
+</p>
 
-通过项目注册表组织工程上下文，将能力分析、任务拆解、Worker 执行、范围检查与结果验证连接起来；任务在受管 worktree 中执行，Flutter Forge 是主要落地工程。
+**[BoundaryLens](https://github.com/lizy-coding/BoundaryLens)**　我把 Dart 模块的依赖方向和公共入口写成静态检查规则，在 IntelliJ IDEA 和命令行里定位越界引用。
 
-[项目仓库](https://github.com/lizy-coding/agent-hub)
+<details>
+<summary>查看 IDE 中的依赖越界和定时器检查截图</summary>
 
+<p align="center">
+  <img width="49%" alt="IDEA 中的越界依赖提示" src="assets/boundarylens_boundary_error.png">
+  <img width="49%" alt="IDEA 中的定时器规则提示" src="assets/boundarylens_timer_warning.png">
+</p>
 
----
+[最小示例](https://github.com/lizy-coding/BoundaryLens/blob/main/idea-plugin/examples/module_boundary/README.md) · [下载](https://github.com/lizy-coding/BoundaryLens/releases)
 
-# 🤖 AI-assisted Plugin Engineering
+</details>
 
-在当前阶段，我仍然持续借助 AI Agent 建设 Flutter 插件和跨平台基础能力。
+**[flutter_battery](https://github.com/lizy-coding/flutter_battery)**　我在这个插件里把一次性查询和持续监听分开。查询电量用 `MethodChannel`，监听状态变化用 `EventChannel`。
 
-Agent 可以显著提高实现速度，但平台插件涉及原生 API、生命周期、线程、权限和系统差异，不能只依赖代码生成结果。因此，我更关注如何让 Agent 在明确的工程约束中工作。
+业余也在折腾 ESP32 和桌面机器人，尝试把语音指令、Agent 工具调用和设备反馈接起来。
 
+## ✍️ 技术笔记
 
-# 🚀 近期进展
+- [Flutter Channel 双通道调用实战](https://github.com/lizy-coding/blog_documents/blob/main/%E4%B8%80%E7%AE%AD%E5%8F%8C%E9%9B%95%20%E2%80%94%E2%80%94%20Flutter%20Channel%20%E5%8F%8C%E9%80%9A%E9%81%93%E8%B0%83%E7%94%A8%E5%AE%9E%E6%88%98.md) · [Stream 与事件总线对比](https://github.com/lizy-coding/blog_documents/blob/main/%E5%B1%82%E6%AC%A1%E9%80%92%E8%BF%9B%E2%80%94%E2%80%94Stream%E4%B8%8E%E4%BA%8B%E4%BB%B6%E6%80%BB%E7%BA%BF%E5%AF%B9%E6%AF%94.md)
+- [Dio 长连接 RST 排查](https://github.com/lizy-coding/blog_documents/blob/main/%E7%9B%B4%E4%B8%8A%E4%B9%9D%E5%A4%A9%E2%80%94%E2%80%94Dio%20%E9%95%BF%E9%93%BE%E6%8E%A5%20RST%20%E6%8E%92%E6%9F%A5%E5%A4%84%E7%90%86.md) · [Flutter 与嵌入式显示](https://github.com/lizy-coding/blog_documents/blob/main/%E6%AD%A6%E6%9E%97%E4%BA%89%E9%9C%B8%E2%80%94%E2%80%94Flutter%20%E5%B0%8F%E8%AF%95%E5%B5%8C%E5%85%A5%E5%BC%8F%E6%98%BE%E7%A4%BA%E9%A2%86%E5%9F%9F.md)
 
-- **FlutterForge v1.2.10**：GenUI 模块落地——A2UI 消息渐进渲染、动作分级本地过滤（零模型调用）；新增桌面网络诊断模块；macOS / Windows / Android / Web 四端 CI 出包。
-- **BoundaryLens 0.7.1**：首次分发——规则契约、模块公共入口保护，CLI 与 IDEA 双端集成。
-- **Agent Hub**：LangGraph 编排持续实战——worktree 隔离执行、范围检查与结果验证。
-
-> 从 IoT 与跨平台经验出发，  
-> 借助 Agent 建设工程能力，  
-> 再通过编排系统持续完成真实业务交付。
-
----
-
-# 🧠 Engineering Philosophy
-
-> AI Native ≠ Generate Everything
->
-> AI Native =
->
-> * Explicit Context
-> * Clear Boundaries
-> * Structured Execution
-> * Verifiable Results
-> * Human Accountability
-
-我相信：
-
-* IoT 业务首先需要尊重真实设备和平台边界
-* Agent 可以提升执行效率，但不能跳过工程验证
-* Prompt 只能表达意图，契约才能约束执行
-* Worker 完成任务不代表业务已经验收
-* 自动化测试不能完全替代真实平台验证
-* 基础设施的价值最终必须通过业务交付体现
-* 可持续的 AI 开发依赖编排、治理和反馈闭环
-
----
-
-# ✍️ Technical Writing
-
-我会持续记录 Flutter、IoT、跨平台 Plugin、Agent 编排、LangGraph、性能与稳定性治理相关实践。
-
-📚 [掘金](https://juejin.cn/user/2085122730895063/posts)
-
-
----
-
-# 📫 Contact
-
-📧 [zhenyu_li1998@163.com](mailto:zhenyu_li1998@163.com)
-
----
-
-<div align="center">
-
-### From connected devices to orchestrated delivery.
-
-IoT experience defines the boundaries.  
-Engineering systems provide the foundation.  
-Agent orchestration turns them into continuous delivery.
-
-</div>
+[更多笔记](https://github.com/lizy-coding/blog_documents) · [掘金](https://juejin.cn/user/2085122730895063/posts) · [zhenyu_li1998@163.com](mailto:zhenyu_li1998@163.com)
